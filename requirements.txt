@@ -1,0 +1,11 @@
+opencv-python
+pyserial
+pyzxing
+pdf2image
+Pillow
+pyzbar
+numpy
+pylibdmtx        
+pdf417decoder
+zxing-cpp==2.3.0
+scikit-image
